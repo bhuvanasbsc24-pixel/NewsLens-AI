@@ -2,10 +2,11 @@ import re
 import nltk
 from nltk.corpus import stopwords
 
-# Download stopwords if not already available
-nltk.download("stopwords")
-
-stop_words = set(stopwords.words("english"))
+try:
+    stop_words = set(stopwords.words("english"))
+except LookupError:
+    nltk.download("stopwords", quiet=True)
+    stop_words = set(stopwords.words("english"))
 
 def preprocess_text(text):
     if not isinstance(text, str):
