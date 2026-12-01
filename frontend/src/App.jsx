@@ -1090,12 +1090,12 @@ function App() {
           <h1 style={{ margin: 0 }}>{pageTitles[page]}</h1>
         </div>
 
-        {page === "dashboard" && <Dashboard />}
-        {page === "classification" && <ClassificationPage />}
-        {page === "comparison" && <ComparisonPage />}
-        {page === "history" && <HistoryPage />}
-        {page === "analytics" && <AnalyticsPage />}
-        {page === "performance" && <PerformancePage />}
+        {page === "dashboard" && Dashboard()}
+        {page === "classification" && ClassificationPage()}
+        {page === "comparison" && ComparisonPage()}
+        {page === "history" && HistoryPage()}
+        {page === "analytics" && AnalyticsPage()}
+        {page === "performance" && PerformancePage()}
       </main>
     </div>
   );
